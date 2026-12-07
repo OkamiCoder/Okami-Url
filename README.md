@@ -11,7 +11,7 @@ A sleek, dark-themed desktop link shortener built with **CustomTkinter**. Paste 
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 
 --- 
- 
+  
 ## ✨ Features
 
 - 🖥️ Modern dark GUI built with CustomTkinter
