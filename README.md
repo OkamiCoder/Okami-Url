@@ -10,7 +10,7 @@ A sleek, dark-themed desktop link shortener built with **CustomTkinter**. Paste 
 ![CustomTkinter](https://img.shields.io/badge/GUI-CustomTkinter-1F6AA5)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 
---- 
+---  
   
 ## ✨ Features
 
